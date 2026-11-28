@@ -32,3 +32,6 @@ Topic: Instagram bio clarity. Hook: "Your bio has 3 seconds." Flow: cover first 
 
 ## 28 Nov 2026, post 9 (slides, 4K images) and post 10 (Instagram slideshow reel)
 Topic: clear service descriptions, formula plus before and after examples (barber, bakery), words to delete. Theme: sand, espresso, teal.
+
+## 28 Nov 2026, post 11 (slides) and Instagram slideshow reel
+Topic: losing your phone means losing customers; back up chats nightly, keep a customer list you own. Hook: If you lost your phone today. Format: question hook, icon grid, settings UI mockup, table mockup, CTA. Theme: charcoal, signal red, white, drawn cracked phone illustration.
