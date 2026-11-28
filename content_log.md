@@ -1,0 +1,19 @@
+# HQ Empire content log
+Rule: never repeat a topic, hook, fact, flow or colour theme.
+
+## 28 Nov 2026, post 1 (slides)
+Topic: 5 item website brief. Hook: "Just build me a website." Theme: purple clipboard, sticky notes.
+
+## 28 Nov 2026, post 2 (video)
+Topic: same business details on every page. Hook: POV, you drove there and it is closed. Flow: problem, rewind, 3 clues, big word reveal, checklist, link tap. Theme: purple and gold. Voiceover.
+
+## 28 Nov 2026, post 3 (video)
+Topic: booking by chat back and forth versus self booking. Hook: "11 messages to book one appointment." Flow: chat simulation with live counter, LOST stamp, orange wipe, one tap booking demo, send prompt. Theme: warm paper, ink black, signal orange. No voiceover, music and sound effects.
+
+## 28 Nov 2026, post 4 (slides)
+Topic: 3 website myths (Instagram is enough, only for big companies, more pages look professional). Format: myth versus fact, comment prompt. Theme: forest green, cream, lime, coral.
+
+## Used before 28 Nov, do not repeat
+Statistics: 99.7 per cent social networking, 98.3 per cent internet use, 94.6 per cent website figure, 99.6 per cent mobile phone, DOSM MSME figure.
+Videos: The Missing Lead, Two Shops One Day, Dont Scroll, The Messy Desk, Game Over, App Development, Business Systems, CRM Pipeline, Social Media Marketing, Website Speed and Mobile, website videos.
+Slide posts: Phone Test, One Enquiry, Need An App, Post Ideas, Meet HQ Empire.
