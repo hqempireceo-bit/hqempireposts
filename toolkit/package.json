@@ -1,0 +1,13 @@
+{
+  "name": "hqempire_toolkit",
+  "private": true,
+  "dependencies": {
+    "playwright": "^1.50.0",
+    "@fontsource/nunito": "^5.0.0",
+    "@fontsource/fraunces": "^5.0.0",
+    "@fontsource/anton": "^5.0.0",
+    "@fontsource/caveat": "^5.0.0",
+    "@fontsource/special-elite": "^5.0.0",
+    "@fontsource/press-start-2p": "^5.0.0"
+  }
+}
