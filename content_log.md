@@ -26,3 +26,9 @@ Topic: 3 copy and paste messages for asking Google reviews, timing, two rules. F
 
 ## 28 Nov 2026, post 7 (Instagram slideshow reel)
 Same slides as post 6, played as a reel with calm original music. Not new content.
+
+## 28 Nov 2026, post 8 (video, 4K)
+Topic: Instagram bio clarity. Hook: "Your bio has 3 seconds." Flow: cover first frame, profile tap, countdown ring 3 2 1, question bubbles, GONE slam, bio retyped line by line with labels, before and after phones, send prompt, smaller logo ending with tagline voiceover. Theme: maroon, peach, cream.
+
+## 28 Nov 2026, post 9 (slides, 4K images) and post 10 (Instagram slideshow reel)
+Topic: clear service descriptions, formula plus before and after examples (barber, bakery), words to delete. Theme: sand, espresso, teal.
