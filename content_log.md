@@ -17,3 +17,9 @@ Topic: 3 website myths (Instagram is enough, only for big companies, more pages 
 Statistics: 99.7 per cent social networking, 98.3 per cent internet use, 94.6 per cent website figure, 99.6 per cent mobile phone, DOSM MSME figure.
 Videos: The Missing Lead, Two Shops One Day, Dont Scroll, The Messy Desk, Game Over, App Development, Business Systems, CRM Pipeline, Social Media Marketing, Website Speed and Mobile, website videos.
 Slide posts: Phone Test, One Enquiry, Need An App, Post Ideas, Meet HQ Empire.
+
+## 28 Nov 2026, post 5 (video)
+Topic: not showing on Google Maps, 4 step Google Business Profile fix. Hook: searched "barber near me", your shop missing. Flow: search typing, pins dropping, missing pin, two statement cards, 4 step swipe cards with icons, search again with your pin, send prompt. Theme: blueprint cobalt blue, navy, yellow. Voiceover (Instagram, TikTok, AI labels on); music only version on Facebook. Custom cover.
+
+## 28 Nov 2026, post 6 (slides)
+Topic: 3 copy and paste messages for asking Google reviews, timing, two rules. Format: chat bubble templates, save prompt. Theme: pink and charcoal.
