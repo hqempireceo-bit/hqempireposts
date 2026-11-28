@@ -35,3 +35,6 @@ Topic: clear service descriptions, formula plus before and after examples (barbe
 
 ## 28 Nov 2026, post 11 (slides) and Instagram slideshow reel
 Topic: losing your phone means losing customers; back up chats nightly, keep a customer list you own. Hook: If you lost your phone today. Format: question hook, icon grid, settings UI mockup, table mockup, CTA. Theme: charcoal, signal red, white, drawn cracked phone illustration.
+
+## 28 Nov 2026, post 12 (video, 4K)
+Topic: owner answering the same messages late at night, auto replies, menu link, self confirming orders. Hook (emotional): Your family ate dinner without you. Again. Flow: illustrated story with characters (home baker, husband, two children): empty chair at dinner, late night kitchen with moving clock and piling messages, phone UI demo, happy family dinner, send prompt, 6 second ending with tagline voiceover. Theme: deep teal and amber.
