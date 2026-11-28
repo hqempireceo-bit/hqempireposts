@@ -38,3 +38,9 @@ Topic: losing your phone means losing customers; back up chats nightly, keep a c
 
 ## 28 Nov 2026, post 12 (video, 4K)
 Topic: owner answering the same messages late at night, auto replies, menu link, self confirming orders. Hook (emotional): Your family ate dinner without you. Again. Flow: illustrated story with characters (home baker, husband, two children): empty chair at dinner, late night kitchen with moving clock and piling messages, phone UI demo, happy family dinner, send prompt, 6 second ending with tagline voiceover. Theme: deep teal and amber.
+
+## 28 Nov 2026, post 13 (slides, 4K images), day6/slides
+Topic: team tasks lost in one WhatsApp group; 5 signs you have outgrown it, fix is a task board where every task has an owner and a date. Hook: "Noted, boss." Then nobody did it. Format: group chat mockup cover, self check cards with icons and tick boxes, sticky notes, score box (ticked 3 or more), kanban board mockup, CTA. Theme: mint, ink black, lavender, hard drop shadows (neo brutalist). Fonts: Anton, Nunito, Caveat.
+
+## 28 Nov 2026, post 14 (video, 4K), day6/pay
+Topic: chasing customers for payment; invoice sent when the job is done, automatic polite reminder, one tap payment. Hook: You finished the job a week ago, still not paid (cover: JOB DONE. STILL NOT PAID?). Flow: illustrated aircon technician character beside outdoor unit, chat close up typing and deleting reminder messages with DELETE stamps, AWKWARD slam, tear off calendar day 7, 14, 30 with seen no reply, sky blue circle wipe, two phone system demo (mark job done, invoice flies across, reminder, finger taps pay), kopitiam payment received notification with PAID stamp, send prompt. Theme: terracotta, clay brown, cream with sky blue. Voiceover (Instagram, TikTok, AI labels on); music only version on Facebook. Sound: ticking clock, typing, paper tear calendar, chime.
