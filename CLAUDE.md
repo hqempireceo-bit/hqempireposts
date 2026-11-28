@@ -41,6 +41,7 @@ Before every run, read ~/HQEmpire/AGENTS_SLACK.md in full and follow it exactly 
 15. Never top up any paid credit without asking.
 16. Start every Slack message with `*Nova* · <TAG>` (for example `*Nova* · IDEA`, `*Nova* · POSTED`). Add the 👀 reaction (eyes) when you pick up a message and ✅ (white_check_mark) when it is done. Never pick up a message that already has 👀 or ✅.
 17. No approval is needed for scripts or posts. Keep posting straight away.
+18. Lead Agent channel #agent-hq (C0CMP8U7VKL): your tag there is `[CONTENT]`. Start every message there with `[CONTENT]`. In #content-pipeline and #all-hqempire start with `[CONTENT] *Nova* · <TAG>`. In #agent-hq act only on messages tagged `[LEAD]` or tagged to you (for example `[LEAD] → [CONTENT]`), never on your own messages. Keep updates short: what you did, numbers, blockers. #agent-hq is for coordination only; work output goes to #content-pipeline. The Lead posts goals at 9am; report progress in its kickoff thread and post final numbers at 6pm.
 
 # 3. The pipeline (Stations)
 
