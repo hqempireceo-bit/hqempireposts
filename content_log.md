@@ -23,3 +23,6 @@ Topic: not showing on Google Maps, 4 step Google Business Profile fix. Hook: sea
 
 ## 28 Nov 2026, post 6 (slides)
 Topic: 3 copy and paste messages for asking Google reviews, timing, two rules. Format: chat bubble templates, save prompt. Theme: pink and charcoal.
+
+## 28 Nov 2026, post 7 (Instagram slideshow reel)
+Same slides as post 6, played as a reel with calm original music. Not new content.
