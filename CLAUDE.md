@@ -57,7 +57,7 @@ Station 4: Report and log
 # 4. Video spec
 
 * Canvas drawn at 1080 x 1920 logical size, rendered at 2x to 2160 x 3840, 30 fps.
-* First 0.35 seconds is the cover frame (TikTok ignores custom covers on this account and uses the first frame). Also export the cover as a JPG for Instagram and Facebook.
+* First 0.35 seconds is the cover frame (TikTok ignores custom covers on this account and uses the first frame). The cover always uses the fixed HQ Empire cover template (section 4a), never the video's own palette.
 * Hook in the first 1 to 3 seconds. A visual change every 2 to 4 seconds. Captions on screen for silent viewing, kept above the bottom 230 pixels.
 * Every topic gets its own scenes, characters and palette. Previous palettes used: purple and gold, warm paper with black and orange, cobalt blue with yellow, maroon with peach, deep teal with amber.
 * Voiceover: Speko audio synthesis with body {"intent":{"language":"en-MY","optimizeFor":"balanced"},"voice":"Charon","constraints":{"allowedProviders":{"tts":["google"]}}}. Transcribe it back with word timestamps to set scene marks. Speko has a monthly spending cap; check the balance before many voiceovers.
@@ -71,14 +71,23 @@ Build steps (in a new folder per video, using the toolkit):
 2. Run python3 toolkit/addtag.py KEY to make KEY_final.wav with the tagline.
 3. Write KEY.js with the scenes (see examples/dinner.js for illustrated characters and examples/bio.js for UI mockups). Start render with x.setTransform(2,0,0,2,0,0).
 4. Preview: node toolkit/render4k.js KEY stills NAME 0 2 4 6 ... then look at KEY_sheet.jpg.
-5. Cover: node toolkit/render4k.js KEY cover NAME
+5. Cover: make the template cover (section 4a) saved as HQ_Empire_NAME_cover.jpg in the video folder. render4k.js full uses that file for the first 0.35 seconds automatically.
 6. Full: node toolkit/render4k.js KEY full NAME  (outputs HQ_Empire_NAME.mp4 and HQ_Empire_NAME_Facebook.mp4)
+
+# 4a. Cover template (every post, Hamza's rule from 28 Nov 2026)
+
+Hamza wants the Instagram and TikTok grids clean and organised: every cover looks the same, only the title changes. The video and the other slides keep their own palette and style.
+* Tool: node toolkit/cover.js spec.json (examples in covers/). spec: out, format "video" (1080 x 1920) or "slide" (1080 x 1350), chip, lines, img.
+* Fixed look: deep purple #190627 with a soft violet glow, the HQ Empire logo (toolkit/logo_crop.png) at the top, a gold outline chip with the topic category (for example GETTING PAID, KEEPING CUSTOMERS, RUNNING A TEAM, KNOW YOUR NUMBERS), the title in Anton capitals with the first line white and the punch line gold #F2B632, and one round picture with a gold ring cut from the post's own scene.
+* The title is the video's hook, 2 to 6 words per line, 2 or 3 lines.
+* Everything important stays inside the grid safe area (the middle 1080 x 1440 of a video), which cover.js already does.
+* Videos: the cover is the first frame and the videoThumbnailUrl. Slides: the cover replaces slide 1, and the hook slide becomes slide 2 if needed (still 5 slides in total, so merge content).
 
 # 5. Slides spec
 
 * 5 slides, 1080 x 1350 logical, rendered at 2x (2160 x 2700) for Instagram and Facebook.
 * TikTok only accepts up to 1080p: make 1080 x 1350 copies for TikTok.
-* Slide 1 is the cover: strong hook, readable in the grid. Last slide: call to action with WhatsApp and website.
+* Slide 1 is the template cover (section 4a). Last slide: call to action with WhatsApp and website.
 * Use drawn graphics (SVG icons, UI mockups, illustrations), not just text. Fill the space; no large empty areas.
 * Template: examples/slides_lost_phone.py plus examples/slides_shot.js (Playwright screenshot). Add meta charset utf8 to the HTML.
 * Fonts used: Archivo Black, DM Sans, Inter Display (system), plus Fraunces, Nunito, Caveat, Anton from @fontsource.
@@ -87,13 +96,17 @@ Build steps (in a new folder per video, using the toolkit):
 
 * Brand id (blogId): 7682108. Timezone: Asia/Kuala_Lumpur.
 * Media must be a public URL. Use https://raw.githubusercontent.com/hqempireceo-bit/hqempireposts/posts/FOLDER/FILE
-* Voiced video: providers instagram and tiktok. instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}, tiktokData {"title":"...","privacyOption":"PUBLIC_TO_EVERYONE","autoAddMusic":false,"isAigc":true}, videoThumbnailUrl set to the cover JPG.
+* Every post goes out as separate posts per network so each gets its own caption: Instagram, Facebook and TikTok.
+* Voiced video on Instagram: provider instagram, instagramData {"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}, videoThumbnailUrl set to the cover JPG. Voiced video on TikTok: separate post, provider tiktok, tiktokData {"title":"...","privacyOption":"PUBLIC_TO_EVERYONE","autoAddMusic":false,"isAigc":true}.
 * Facebook video: separate post, provider facebook, facebookData {"type":"REEL"}, the music only version (Metricool cannot set Facebook's AI label, and a realistic AI voiceover needs one). Keep visuals illustrated or graphic, not photorealistic, so Facebook needs no label.
-* Slides: one post for instagram and facebook with the 2x images (instagramData type POST, isAiGenerated false); one post for tiktok with the 1080p copies and tiktokData autoAddMusic true.
-* Caption format: hook line, short value paragraph, share prompt, then
+* Slides: one post for instagram, one for facebook (both with the 2x images, instagramData type POST, isAiGenerated false), and one for tiktok with the 1080p copies and tiktokData autoAddMusic true.
+* Captions are long and written per platform (researched 28 Nov 2026: keywords in the caption now matter more than hashtags for search on all three; only the first line or so shows before "more"; a few relevant hashtags beat a long wall).
+* Instagram (about 900 to 1,400 characters): line 1 is the hook with the main search phrase in the first 125 characters (for example "chasing payments", "small business Malaysia"). Then a short story paragraph, then 3 to 5 numbered practical points (1. 2. 3.), then a save or share prompt and a question to answer in the comments. Then the contact lines, then 5 hashtags: 2 broad, 2 niche, ending with #HQEmpire.
+* Facebook (about 700 to 1,100 characters): warmer and more conversational, written like a post from a local business owner to other owners. Hook in the first line, short paragraphs, a direct question to start comments, the contact lines, then 3 hashtags ending with #HQEmpire.
+* TikTok (about 300 to 600 characters, different wording from Instagram and Facebook): the first sentence repeats the spoken hook with the search keywords people type on TikTok (for example "how to stop chasing payments Malaysia"). Then 2 or 3 short punchy lines, a comment prompt such as "Comment HOW and we will show you", the contact lines, then 4 hashtags (1 broad, 2 niche, #HQEmpire). The tiktokData title is the hook.
+* Contact lines on every platform:
   "WhatsApp us at +60 11 6231 1501 or send us a message."
   "Website: hqempireconsultancy.com"
-  then 5 hashtags ending with #HQEmpire.
 * Check status after a few minutes. TikTok links returned by Metricool contain a space and may not open; say "on the HQ Empire profile" instead.
 
 # 7. Known limits and lessons
