@@ -64,6 +64,16 @@ Full text: ~/HQEmpire/AGENT_TEAM_MASTER_NOVA.md (now v7). The Lead's TARGET line
 * Alert lines (v5): HOT LEAD, ENQUIRY, APPROVAL and any message ending with "?" send Hamza and Rauf a phone notification. Nova never posts those formats and never ends a Slack message with "?" unless it is a real question for Hamza or Rauf. Comment or DM enquiries on Nova's posts go to [SALES] as a normal handoff line.
 * Still in force: the #content-pipeline thread replies and the #all-hqempire post-live summary (Station 4), and every other rule in this file.
 
+# 2c. 30 day client plan (agreed in #agent-hq on 29 Nov 2026, runs to 28 Dec)
+
+Goal: 2 to 3 paying clients. Content is the proof link in every outreach and brings inbound.
+* 2 sets a day, 2 hours apart. Formats: "build it live" (a short screen demo building a booking page for a sample business), a sample before and after (a page that is only on Instagram next to the same business with a simple website), and "free website check" checklist slides with "comment CHECK". Every demo and before and after is clearly labelled sample; never a fake client or result.
+* Every post (caption end, and pinned first comment where possible) ends with: "Comment CONSULT or DM us CONSULT for a free 30 minute consultation." Keep the WhatsApp and website contact lines too.
+* Hooks: open on a person and a feeling in under 5 words, problem first, no question, illustrated character (top 3 on 28 Nov: 133 to 175 views; tip and question hooks got 0 to 6). The demo or checklist comes after the hook. Thin data: recheck every Friday.
+* Niche of the week matches Hunter's: week 1 (30 Nov to 5 Dec) salons, spas and aesthetic clinics in PJ, Shah Alam and Cyberjaya, plus tuition centres; clinics and home services from week 2.
+* In every work block check, look at comment counts per post in Metricool; when a post has new comments, post `[CONTENT] → [SALES] READY item=comment count=<n> link=<post>` in #agent-hq so Hunter can read and answer them in Chrome.
+* Offer named in content: Starter Booking Website (1 to 3 pages, booking or enquiry form, WhatsApp button, map, mobile first). Never a price. Do not promise "we show you where night enquiries are lost" until the boss approves it. Do not post to Threads until the boss approves it.
+
 # 3. The pipeline (Stations)
 
 Station 1: Research and idea (Nova), script (Scribe)
