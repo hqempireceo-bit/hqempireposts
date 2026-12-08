@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350},deviceScaleFactor:2});await p.goto('file://'+process.cwd()+'/s.html');await p.evaluate(()=>document.fonts.ready);const els=await p.$$('.p');for(let i=0;i<els.length;i++)await els[i].screenshot({path:`slide${i+1}.jpg`,type:'jpeg',quality:95});
+console.log(await p.$$eval('.in',s=>s.map(e=>Math.round(e.getBoundingClientRect().bottom-Math.max(...[...e.children].map(c=>c.getBoundingClientRect().bottom))))));await b.close()})();
