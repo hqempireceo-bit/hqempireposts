@@ -54,3 +54,9 @@ Topic: regular customers quietly drifting away; customer list flags anyone not s
 ## Planned (agreed with [LEAD] in #agent-hq)
 * Sun 29 Nov 2026: cancelled (team paused, then planning only). Nothing posted.
 * From Mon 30 Nov 2026: 30 day client plan, see CLAUDE.md section 2c. Week 1 niche: salons, spas, aesthetic clinics (PJ, Shah Alam, Cyberjaya) and tuition centres. Topics come from Scribe's scripts and the Lead's kickoff. "Slow website on a phone" is still unused and available.
+
+## 8 Dec 2026, Set 1 video (4K), day8/mei
+Topic: salon customer messages at 11pm, owner replies at 9am, she has already booked the next salon through its booking page. Hook: She messaged at 11pm. You replied at 9am. (cover chip TAKING BOOKINGS). Flow: illustrated mum Mei on a sofa at night, wedding card, kids asleep, unanswered chat with 11:07 PM chip, NOTHING slam, sample booking page with Saturday 10am, morning reply too late, closed salon asleep, sample booking page with slots, CONSULT end card, ending film. Theme: midnight navy, blush pink, cream with mint. Voiceover (IG, TikTok, AI labels on); music only version on Facebook. Built 30 Nov to 1 Dec, published 8 Dec 14:02.
+
+## 8 Dec 2026, Set 1 slides (4K images), day8/slides
+Topic: free website check for salons, comment CHECK: services and hours visible, book in under a minute, WhatsApp and map work in one tap, score box. Hook: Three taps. Then she gave up. Format: template cover, tilted phone mockup of a sample salon page with 3 numbered taps, checklist tiles with tick boxes and icons, dark score card, CTA. Theme: sage green, cream, berry, ink (hard offset shadows). Fonts: Fraunces, Nunito, Caveat. Scheduled 8 Dec 17:00.
