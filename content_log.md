@@ -60,3 +60,14 @@ Topic: salon customer messages at 11pm, owner replies at 9am, she has already bo
 
 ## 8 Dec 2026, Set 1 slides (4K images), day8/slides
 Topic: free website check for salons, comment CHECK: services and hours visible, book in under a minute, WhatsApp and map work in one tap, score box. Hook: Three taps. Then she gave up. Format: template cover, tilted phone mockup of a sample salon page with 3 numbered taps, checklist tiles with tick boxes and icons, dark score card, CTA. Theme: sage green, cream, berry, ink (hard offset shadows). Fonts: Fraunces, Nunito, Caveat. Scheduled 8 Dec 17:00.
+
+## 11 Dec 2026, 3 posts (day9)
+* Video "Monday. Already full." (salon booking page, gain framing, warm sunrise palette), live 17:31 IG, FB, TikTok.
+* Photo "Closed. Still booking." (night salon, sample booking page), live 17:55 IG and FB (IG restricted activity warning).
+* Video "Hi. Then nothing." (spa WhatsApp ready message, lavender and sand), live 18:20 IG, FB, TikTok.
+
+## Scheduled for 14 Dec 2026 (day10, Rauf's KPI)
+* 14:00 Video "200 guests. 40 replies." Smart RSVP for wedding planners (blush, ivory, wine, gold).
+* 16:00 Video "He wanted to donate. Could not find you." websites for NGOs and companies (navy, coral, cream).
+* 18:00 Poster "What we build for you", 7 services, no prices, CTA tap the link in our bio.
+* 20:00 Video "New hire. Visa not ready." visa services for companies (charcoal, emerald).
