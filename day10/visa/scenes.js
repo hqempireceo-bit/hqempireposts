@@ -1,0 +1,16 @@
+const CH='#23262E',EM='#2BB673',WH='#F5F7F6',INK='#16181D',SK='#C8946C',RD='#E5533D';
+const dan=(cx,cy,m,s)=>person(cx,cy,m,s,'#4F6D8C','#2B1E16',false,INK,SK);
+function cal(cx,cy,bad){R(cx-260,cy-240,520,480,40,WH);R(cx-260,cy-240,520,110,[40,40,0,0],EM);T('MONDAY',cx,cy-185,56,'#fff','Huge');T('First day',cx,cy-40,50,INK,'Round',900);T('New engineer',cx,cy+30,40,'#555','Round',900);if(bad){R(cx-200,cy+90,400,90,45,RD);T('Visa not ready',cx,cy+135,38,'#fff','Round',900)}}
+function sHook(){bg(CH,'#15171C','rgba(43,182,115,.15)');cal(540,880,t>M.ready);if(t>.35){slam('NEW HIRE.',540,240,150,WH,.35);slam('VISA NOT READY.',540,400,120,RD,M.ready)}}
+function paper(xx,yy,a,lbl){rot(xx,yy,a,()=>{R(-110,-140,220,280,12,WH);for(let i=0;i<5;i++)R(-80,-90+i*40,160,14,7,'#CCD3DA');T(lbl,0,-115,24,INK,'Round',900)})}
+function sChase(){bg(WH,'#E6ECEA');R(80,1150,920,40,10,'#C9B79C');dan(540,900,'stress',.9);['Form','Letter','Booking'].forEach((l,i)=>{const k=(t*.6+i*.33)%1;paper(220+i*320,430+Math.sin(t*2+i)*30,Math.sin(t+i)*.3,l)});rise('Meet Daniel, HR manager',540,160,64,CH,M.meet)}
+function sStuck(){bg(CH,'#15171C');R(0,1150,1080,770,0,'#2E323B');for(let i=0;i<4;i++)R(120+i*230,900,160,250,10,'#3A3F49');person(540,860,'neutral',.75,EM,'#4A2E1E',true,INK,'#B98564');R(660,1000,120,170,20,'#C0392B');R(700,980,40,30,8,'#7A2A20');R(200,300,680,180,30,'#33373F');T('DEPARTURES',540,350,40,EM,'Round',900);T('Waiting for visa',540,420,44,RD,'Round',900);rise('Stuck waiting abroad',540,160,72,WH,M.stuck)}
+function plane(cx,cy,a,c){rot(cx,cy,a,()=>{x.fillStyle=c;x.beginPath();x.moveTo(60,0);x.lineTo(-50,-14);x.lineTo(-50,14);x.closePath();x.fill();x.beginPath();x.moveTo(5,0);x.lineTo(-25,-55);x.lineTo(-40,-55);x.lineTo(-15,0);x.lineTo(-40,55);x.lineTo(-25,55);x.closePath();x.fill()})}
+function sHandle(){bg(WH,'#E6ECEA');rise('We handle visas for companies',540,180,58,CH,M.handle);R(120,420,840,330,40,'#fff');T('Coming to Malaysia',540,500,48,CH,'Round',900);const k=(t*.5)%1;plane(200+680*k,640,0,EM);R(120,820,840,330,40,'#fff');T('Going abroad',540,900,48,CH,'Round',900);plane(880-680*k,1040,Math.PI,EM)}
+function sCheck(){bg(WH,'#E6ECEA');R(140,360,800,960,40,'#fff');T('Your visa checklist',540,450,48,CH,'Round',900);sample(540,515,INK,WH);
+ ['Documents collected','Application submitted','Appointment booked','Visa approved: you are notified'].forEach((s,i)=>{const on=t>M.one+.6+i*.8;O(240,640+i*170,40,on?EM:'#E3E8E6');if(on)L([[222,640+i*170],[236,656+i*170],[262,624+i*170]],'#fff',8);T(s,310,640+i*170,36,on?CH:'#9AA3AB','Round',900,'left')});rise('One contact. Clear steps.',540,200,64,CH,M.one)}
+function sHR(){bg(CH,'#15171C','rgba(43,182,115,.25)');dan(540,520,'happy',.85);rise('So HR',540,1000,110,WH,M.hr);slam('GETS BACK TO HR.',540,1160,120,EM,M.hr+.4)}
+window.render=time=>{t=time;x.setTransform(2,0,0,2,0,0);x.globalAlpha=1;
+ if(t<0){bg(WH,'#E6ECEA');dan(330,900,'stress',.95);cal(780,880,true);return}
+ if(t<M.meet-.05)sHook();else if(t<M.stuck-.05)sChase();else if(t<M.handle-.05)sStuck();else if(t<M.one-.05)sHandle();else if(t<M.hr-.05)sCheck();else if(t<M.cta-.05)sHR();else ctaScene(EM,'#22995F',INK,'#fff');
+ captions('rgba(22,24,29,.9)',WH);fadeOut('#1a0729')};
