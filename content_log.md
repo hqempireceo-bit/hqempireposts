@@ -71,3 +71,6 @@ Topic: free website check for salons, comment CHECK: services and hours visible,
 * 16:00 Video "He wanted to donate. Could not find you." websites for NGOs and companies (navy, coral, cream).
 * 18:00 Poster "What we build for you", 7 services, no prices, CTA tap the link in our bio.
 * 20:00 Video "New hire. Visa not ready." visa services for companies (charcoal, emerald).
+
+## 13 Dec 2026, sprint video (day11/app)
+* Video "Who owns your customer?" own ordering and loyalty app for cafes (order ahead, points, offers, one system for sales and stock). Photoreal stills with motion, voiced; music only 1080p version on Facebook. Live 15:03 IG, FB, TikTok (14:30 attempt failed: half written files uploaded).
