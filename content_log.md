@@ -74,3 +74,9 @@ Topic: free website check for salons, comment CHECK: services and hours visible,
 
 ## 13 Dec 2026, sprint video (day11/app)
 * Video "Who owns your customer?" own ordering and loyalty app for cafes (order ahead, points, offers, one system for sales and stock). Photoreal stills with motion, voiced; music only 1080p version on Facebook. Live 15:03 IG, FB, TikTok (14:30 attempt failed: half written files uploaded).
+
+## 14 Dec 2026: HQ Empire TikTok ad (supplied by Hamza)
+* Format: 62 second motion graphics brand ad from Hamza (Downloads/HQ-Empire-TikTok-Ad.mp4), template cover prepended as first frame.
+* Topic: services overview (websites, systems, chatbots, Meta ads, written project agreement, HQ Quran Academy).
+* Hook: "Need a website? Build your business with HQ Empire". Palette: purple and gold (the ad's own).
+* Posted: TikTok only, 14 Dec 03:16, at Hamza's request. Files: day12/ad.
