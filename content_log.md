@@ -80,3 +80,8 @@ Topic: free website check for salons, comment CHECK: services and hours visible,
 * Topic: services overview (websites, systems, chatbots, Meta ads, written project agreement, HQ Quran Academy).
 * Hook: "Need a website? Build your business with HQ Empire". Palette: purple and gold (the ad's own).
 * Posted at Hamza's request: TikTok 14 Dec 03:16 (post.mp4); Instagram Reel and Facebook Reel 03:22 (post_hq.mp4, two pass 11.8M, 1080p60). Links: https://www.instagram.com/reel/Dg5npedzc3B/ , https://facebook.com/reel/1473949814884841 , TikTok on the HQ Empire profile. Files: day12/ad.
+
+## 14 Dec 2026: HQ Empire Malay ad (supplied by Hamza)
+* Format: 70 second Malay motion graphics brand ad from Hamza (Downloads/HQ-Empire-TikTok-Ad-Malay.mp4), Malay template cover "NAK ADA LAMAN WEB? / KITA BUATKAN." prepended.
+* Captions in casual Malay (korang tone) per platform, at Hamza's request. Palette: purple and gold (the ad's own).
+* Posted on TikTok, Instagram Reel and Facebook Reel, 14 Dec 12:25, same file post_hq.mp4 (two pass 10.4M, 1080p60). Files: day12/ad_my.
