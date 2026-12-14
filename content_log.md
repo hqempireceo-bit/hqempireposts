@@ -84,4 +84,4 @@ Topic: free website check for salons, comment CHECK: services and hours visible,
 ## 14 Dec 2026: HQ Empire Malay ad (supplied by Hamza)
 * Format: 70 second Malay motion graphics brand ad from Hamza (Downloads/HQ-Empire-TikTok-Ad-Malay.mp4), Malay template cover "NAK ADA LAMAN WEB? / KITA BUATKAN." prepended.
 * Captions in casual Malay (korang tone) per platform, at Hamza's request. Palette: purple and gold (the ad's own).
-* Posted on TikTok, Instagram Reel and Facebook Reel, 14 Dec 12:25, same file post_hq.mp4 (two pass 10.4M, 1080p60). Files: day12/ad_my.
+* TikTok published 14 Dec 12:25 (post_hq.mp4, two pass 10.4M, 1080p60). Instagram failed 4 times (12:25 to 12:58, "Media container not created by unknown cause") and Facebook 3 times ("Length of the file has changed (failed to resume)"), with both post_hq.mp4 and post_ig.mp4 (30fps); same format as the English ad that published at 03:22, so likely a Meta side issue. Not yet on IG or FB. Files: day12/ad_my.
