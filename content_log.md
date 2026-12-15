@@ -85,3 +85,8 @@ Topic: free website check for salons, comment CHECK: services and hours visible,
 * Format: 70 second Malay motion graphics brand ad from Hamza (Downloads/HQ-Empire-TikTok-Ad-Malay.mp4), Malay template cover "NAK ADA LAMAN WEB? / KITA BUATKAN." prepended.
 * Captions in casual Malay (korang tone) per platform, at Hamza's request. Palette: purple and gold (the ad's own).
 * TikTok published 14 Dec 12:25 (post_hq.mp4, two pass 10.4M, 1080p60). Instagram failed 4 times (12:25 to 12:58, "Media container not created by unknown cause") and Facebook 3 times ("Length of the file has changed (failed to resume)"), with both post_hq.mp4 and post_ig.mp4 (30fps); same format as the English ad that published at 03:22, so likely a Meta side issue. Not yet on IG or FB. Files: day12/ad_my.
+
+## 16 Dec 2026: two motion graphic videos, no voiceover (day13)
+* Video "Busy month. Empty account." profit leaks: little discounts, expired stock, a best seller that loses money; fix is profit by item. Palette ink black, electric lime, cream, red. Illustrated register, bank app, leaking bucket, receipts with stamps, shelf to bin, stacked bar, profit dashboard. Music only (D minor, 120 BPM), tagline on ending. 4K60, 51s. Files day13/money.
+* Video "She quit. Nobody knows how." staff knowledge in one head; fix is a team guide with checklists and search. Palette tomato, off white, warm ink, mustard. Swinging badge flip, door slam, team chat counter, orbiting tasks, lightbulb off, team guide app, new hire progress, STAFF LEAVE SYSTEMS STAY. Music only (E minor). 4K60, 49s. Files day13/quit.
+* Scheduled 16 Dec 01:20 and 01:25 on IG, FB, TikTok: all 6 failed "You have reached your Metricool account limit." Not posted yet.
